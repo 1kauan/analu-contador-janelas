@@ -1,0 +1,7 @@
+[
+  {"id":"m4","clinicId":"c1","patientPhone":"FICTICIO-01","from":"patient","sentAt":"2027-03-03T11:00:00-03:00"},
+  {"id":"m1","clinicId":"c1","patientPhone":"FICTICIO-01","from":"patient","sentAt":"2027-03-01T09:00:00-03:00"},
+  {"id":"m3","clinicId":"c1","patientPhone":"FICTICIO-01","from":"patient","sentAt":"2027-03-02T10:00:00-03:00"},
+  {"id":"m2","clinicId":"c1","patientPhone":"FICTICIO-01","from":"clinic","sentAt":"2027-03-02T09:59:00-03:00"},
+  {"id":"m4","clinicId":"c1","patientPhone":"FICTICIO-01","from":"patient","sentAt":"2027-03-03T11:00:00-03:00"}
+]

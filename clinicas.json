@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c1",
+    "timezone": "America/Sao_Paulo",
+    "professionals": 1,
+    "quotaPerProfessional": 2,
+    "overageCents": 50
+  }
+]

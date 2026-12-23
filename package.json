@@ -1,0 +1,12 @@
+{
+  "name": "contador-janelas-conversa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node --test",
+    "generate": "node gerar-dados.js"
+  }
+}
